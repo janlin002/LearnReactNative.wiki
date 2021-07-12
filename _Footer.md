@@ -1,1 +1,0 @@
-這是一個學習React-Native的筆記
