@@ -72,7 +72,7 @@ const FAKE_DATA = [
 export default function Home(props) {
   const [dataItem, setDataItem] = useState('');
   
-  //使用UseEffect
+  //使用UseEffect，讓程式在初始化時可以吃到FAKE_DATA裡面的值
   useEffect(() => {
     const fakeData = FAKE_DATA;
     setDataItem(fakeData);
