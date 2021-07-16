@@ -5,4 +5,5 @@
 ```javascript
 AsyncStorage.setItem() // 存入
 AsyncStorage.getItem() // 讀取
+AsyncStorage.removeItem() // 刪除
 ```
