@@ -13,7 +13,7 @@ renderItem = 希望執行的方式
 keyExtractor = 給每個元素id
 ```
 ### FlatList操作
-```bash
+```javascript
 import React, { useState, useEffect } from 'react';
 import {
   StyleSheet,
