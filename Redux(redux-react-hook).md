@@ -32,7 +32,7 @@ export default function reducer(state = initialState, action){
    case CHANGE_NAME:
     return{...state, newName: action.payload.newName}
    default:
-    return null
+    return state
 }
 }
 ```
