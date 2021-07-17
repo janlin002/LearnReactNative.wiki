@@ -11,3 +11,15 @@ npm i redux-react-hook --save
       |-reducer.js
       |-store.js
 ```
+### action.js
+```javascript
+```
+### reducer.js
+```javascript
+```
+### store.js
+```javascript
+```
+### App.js
+```javascript
+```
