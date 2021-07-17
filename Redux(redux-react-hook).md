@@ -61,7 +61,12 @@ const MyApp = () =>(
 ```
 ### UseMappedState vs UseDispatch
 ```javascript
-UseMappedState(state => state.newName)
+// 把initialState的state全域使用
+useMappedState(state => state.newName)
+
+//dispatch法一
 useDispatch({type: 'CHANGE_NAME', payload: {myNewName: name}})
+
+//dispatch法二
 useDispatch(changeName(name))
 ```
