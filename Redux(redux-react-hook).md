@@ -13,13 +13,49 @@ npm i redux-react-hook --save
 ```
 ### action.js
 ```javascript
+export const CHANGE_NAME = 'CHANGE_NAME';
+export function changeName(newName){
+   return{
+  type: 'CHANGE_NAME',
+  payload:{newName:newName}
+}
+}
 ```
 ### reducer.js
 ```javascript
+import 'CHANGE_NAME' from './action'
+const initialState = {
+  newName = 'jan'
+}
+export default function reducer(state = initialState, action){
+   switch(action.type){
+   case CHANGE_NAME:
+    return{...state, newName: action.payload.newName}
+   default:
+    return null
+}
+}
 ```
 ### store.js
 ```javascript
+import reducer from './reducer'
+import {createStore} from 'redux'
+export default function configureStore(){
+  let store = createStore(
+    reducer
+)
+  return store
+}
 ```
 ### App.js
 ```javascript
+import {StoreContext} from 'redux-react-hook'
+import configureStore from './src/redux/store'
+
+const store = configureStore()
+const MyApp = () =>(
+ <StoreContext.Provider value={store}>
+    <App />
+ </StoreContext.Provider>
+)
 ```
