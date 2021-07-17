@@ -11,6 +11,8 @@ npm i redux-react-hook --save
       |-reducer.js
       |-store.js
 ```
+# 基礎Redux環境建構
+
 ### action.js
 ```javascript
 export const CHANGE_NAME = 'CHANGE_NAME';
@@ -61,7 +63,7 @@ const MyApp = () =>(
  )
 )
 ```
-### UseMappedState vs UseDispatch
+# UseMappedState vs UseDispatch
 ```javascript
 // 把initialState的state全域使用
 const myNewName = useMappedState(state => state.newName)
