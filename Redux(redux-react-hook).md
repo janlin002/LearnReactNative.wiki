@@ -59,3 +59,9 @@ const MyApp = () =>(
  </StoreContext.Provider>
 )
 ```
+### UseMappedState vs UseDispatch
+```javascript
+UseMappedState(state => state.newName)
+useDispatch({type: 'CHANGE_NAME', payload: {myNewName: name}})
+useDispatch(changeName(name))
+```
