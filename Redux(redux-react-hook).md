@@ -54,9 +54,11 @@ import configureStore from './src/redux/store'
 
 const store = configureStore()
 const MyApp = () =>(
- <StoreContext.Provider value={store}>
-    <App />
- </StoreContext.Provider>
+ return(
+    <StoreContext.Provider value={store}>
+      <App />
+    </StoreContext.Provider>
+ )
 )
 ```
 ### UseMappedState vs UseDispatch
