@@ -65,6 +65,8 @@ const MyApp = () =>(
 ```
 # UseMappedState vs UseDispatch
 ```javascript
+import { useMappedState, useDispatch } from 'redux-react-hook';
+
 // 把initialState的state全域使用
 const myNewName = useMappedState(state => state.newName)
 <Text>{myNewName}</Text>
