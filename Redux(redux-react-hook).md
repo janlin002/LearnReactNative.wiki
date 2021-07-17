@@ -69,8 +69,10 @@ const MyApp = () =>(
 const myNewName = useMappedState(state => state.newName)
 <Text>{myNewName}</Text>
 
-//dispatch法一
+
 const dispatch = useDispatch();
+
+//dispatch法一
 dispatch({type: 'CHANGE_NAME', payload: {myNewName: name}})
 
 //dispatch法二
