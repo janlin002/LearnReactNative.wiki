@@ -3,3 +3,5 @@
 [政府開放資料](https://data.gov.tw/)
 
 [Azure](https://azure.microsoft.com/zh-tw/services/app-service/api/)
+
+[Google Book Api](https://stats.nba.com/stats/teamvsplayer)
