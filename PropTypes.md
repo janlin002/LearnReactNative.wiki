@@ -1,6 +1,6 @@
 主要是鑒定傳過來的props的型別是否有符合規定
 
-```bash
+```javascript
 npm i prop-types
 import PropTypes from 'prop-types'
 
