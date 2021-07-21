@@ -6,4 +6,4 @@
 
 [Google Book Api](https://stats.nba.com/stats/teamvsplayer)
 
-[Ray Github](https://github.com/hsiangfeng/APIList)
+[Ray's Github](https://github.com/hsiangfeng/APIList)
